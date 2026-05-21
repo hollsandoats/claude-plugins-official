@@ -1,51 +1,51 @@
-# Claude Code Plugins Directory
+# Directorio de Plugins de Claude Code
 
-A curated directory of high-quality plugins for Claude Code.
+Un directorio curado de plugins de alta calidad para Claude Code.
 
-> **⚠️ Important:** Make sure you trust a plugin before installing, updating, or using it. Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change. See each plugin's homepage for more information.
+> **⚠️ Importante:** Asegúrate de confiar en un plugin antes de instalarlo, actualizarlo o usarlo. Anthropic no controla qué servidores MCP, archivos u otro software se incluyen en los plugins y no puede verificar que funcionarán como se espera ni que no cambiarán. Consulta la página de inicio de cada plugin para obtener más información.
 
-## Structure
+## Estructura
 
-- **`/plugins`** - Internal plugins developed and maintained by Anthropic
-- **`/external_plugins`** - Third-party plugins from partners and the community
+- **`/plugins`** - Plugins internos desarrollados y mantenidos por Anthropic
+- **`/external_plugins`** - Plugins de terceros de socios y la comunidad
 
-## Installation
+## Instalación
 
-Plugins can be installed directly from this marketplace via Claude Code's plugin system.
+Los plugins se pueden instalar directamente desde este marketplace a través del sistema de plugins de Claude Code.
 
-To install, run `/plugin install {plugin-name}@claude-plugins-official`
+Para instalar, ejecuta `/plugin install {nombre-del-plugin}@claude-plugins-official`
 
-or browse for the plugin in `/plugin > Discover`
+o busca el plugin en `/plugin > Discover`
 
-## Contributing
+## Contribuir
 
-### Internal Plugins
+### Plugins Internos
 
-Internal plugins are developed by Anthropic team members. See `/plugins/example-plugin` for a reference implementation.
+Los plugins internos son desarrollados por miembros del equipo de Anthropic. Consulta `/plugins/example-plugin` para ver una implementación de referencia.
 
-### External Plugins
+### Plugins Externos
 
-Third-party partners can submit plugins for inclusion in the marketplace. External plugins must meet quality and security standards for approval. To submit a new plugin, use the [plugin directory submission form](https://clau.de/plugin-directory-submission).
+Los socios externos pueden enviar plugins para su inclusión en el marketplace. Los plugins externos deben cumplir con los estándares de calidad y seguridad para su aprobación. Para enviar un nuevo plugin, usa el [formulario de envío del directorio de plugins](https://clau.de/plugin-directory-submission).
 
-## Plugin Structure
+## Estructura de un Plugin
 
-Each plugin follows a standard structure:
+Cada plugin sigue una estructura estándar:
 
 ```
-plugin-name/
+nombre-del-plugin/
 ├── .claude-plugin/
-│   └── plugin.json      # Plugin metadata (required)
-├── .mcp.json            # MCP server configuration (optional)
-├── commands/            # Slash commands (optional)
-├── agents/              # Agent definitions (optional)
-├── skills/              # Skill definitions (optional)
-└── README.md            # Documentation
+│   └── plugin.json      # Metadatos del plugin (obligatorio)
+├── .mcp.json            # Configuración del servidor MCP (opcional)
+├── commands/            # Comandos de barra (opcional)
+├── agents/              # Definiciones de agentes (opcional)
+├── skills/              # Definiciones de habilidades (opcional)
+└── README.md            # Documentación
 ```
 
-## License
+## Licencia
 
-Please see each linked plugin for the relevant LICENSE file.
+Consulta cada plugin vinculado para ver el archivo de LICENCIA correspondiente.
 
-## Documentation
+## Documentación
 
-For more information on developing Claude Code plugins, see the [official documentation](https://code.claude.com/docs/en/plugins).
+Para más información sobre el desarrollo de plugins de Claude Code, consulta la [documentación oficial](https://code.claude.com/docs/en/plugins).
